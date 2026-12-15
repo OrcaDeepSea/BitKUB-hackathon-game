@@ -1,0 +1,33 @@
+{
+  "name": "gacha-crypt-chain",
+  "version": "1.0.0",
+  "description": "KUB Chain contracts, server and wallet module for Gacha Crypt",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "hardhat test",
+    "test:offline": "USE_SOLCJS=1 hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network kubTestnet",
+    "server": "node server/index.js",
+    "web": "npx serve web -l 8080"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0",
+    "bs58": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "ethers": "^6.17.0",
+    "express": "^5.3.0",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@solana/web3.js": "^1.99.0",
+    "hardhat": "^2.30.0",
+    "solc": "^0.8.24"
+  }
+}

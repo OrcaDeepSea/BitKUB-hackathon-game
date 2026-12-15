@@ -1,0 +1,5 @@
+{
+  "_how": "Rename this file to sfx.json and put audio files (wav, mp3 or ogg) in assets/sfx/. Every name listed here replaces the built-in sound; names you leave out keep the built-in one.",
+  "coin": "coin.wav",
+  "chest_m": "mythic_fanfare.mp3"
+}

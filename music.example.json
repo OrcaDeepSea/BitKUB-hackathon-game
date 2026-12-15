@@ -1,0 +1,5 @@
+{
+  "_how": "Rename this file to music.json and put looping audio files (mp3, ogg or wav) in assets/music/. Tracks: stage1, stage2, boss, shop, menu. Tracks you leave out keep the built-in chiptune.",
+  "stage1": "mossy_keep.mp3",
+  "boss": "boss_theme.ogg"
+}
